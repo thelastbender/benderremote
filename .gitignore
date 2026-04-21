@@ -1,0 +1,28 @@
+# Banco de dados local - NUNCA commitar
+*.db
+*.db-journal
+*.sqlite
+
+# Dados de sessão exportados
+*.mxtsessions
+rdm_sessions.csv
+MobaXterm_to_RDM.rdm
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ambiente virtual
+venv/
+env/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+.DS_Store

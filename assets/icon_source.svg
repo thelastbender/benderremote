@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Background circle -->
+  <circle cx="128" cy="128" r="128" fill="#1a1a2e"/>
+  
+  <!-- Robot scaled and centered -->
+  <g transform="translate(56, 20) scale(0.45)">
+    <!-- Shadow -->
+    <ellipse cx="160" cy="470" rx="90" ry="10" fill="#00000030"/>
+
+    <!-- Legs -->
+    <rect x="118" y="380" width="40" height="80" rx="8" fill="#b8c0d0"/>
+    <rect x="162" y="380" width="40" height="80" rx="8" fill="#b8c0d0"/>
+    <rect x="108" y="444" width="60" height="22" rx="8" fill="#9aa0b0"/>
+    <rect x="152" y="444" width="60" height="22" rx="8" fill="#9aa0b0"/>
+
+    <!-- Torso -->
+    <rect x="95" y="230" width="130" height="158" rx="16" fill="#ccd4e4"/>
+    <rect x="111" y="248" width="98" height="88" rx="8" fill="#0d1117"/>
+    <rect x="119" y="258" width="40" height="12" rx="3" fill="#00aa55"/>
+    <rect x="119" y="275" width="62" height="9" rx="3" fill="#2255bb"/>
+    <rect x="119" y="289" width="52" height="9" rx="3" fill="#bb4400"/>
+    <text x="119" y="322" font-family="monospace" font-size="10" fill="#00ff88">● online</text>
+
+    <!-- Left arm -->
+    <rect x="49" y="240" width="40" height="100" rx="13" fill="#b8c0d0"/>
+    <ellipse cx="69" cy="348" rx="20" ry="15" fill="#a8b0c0"/>
+
+    <!-- Right arm raised -->
+    <g transform="rotate(-30 240 252)">
+      <rect x="222" y="234" width="40" height="88" rx="13" fill="#b8c0d0"/>
+    </g>
+    <ellipse cx="248" cy="204" rx="20" ry="15" fill="#a8b0c0"/>
+
+    <!-- Neck -->
+    <rect x="143" y="214" width="34" height="22" rx="7" fill="#b8c0d0"/>
+
+    <!-- Head -->
+    <rect x="90" y="98" width="140" height="124" rx="20" fill="#ccd4e4"/>
+
+    <!-- Antenna -->
+    <line x1="160" y1="98" x2="160" y2="64" stroke="#8a92a2" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="160" cy="56" r="10" fill="#ff3333"/>
+    <circle cx="160" cy="56" r="4" fill="#ffaaaa"/>
+
+    <!-- Side bolts -->
+    <circle cx="90" cy="152" r="7" fill="#a8b0c0"/>
+    <circle cx="230" cy="152" r="7" fill="#a8b0c0"/>
+
+    <!-- Eye visor -->
+    <rect x="108" y="130" width="104" height="42" rx="12" fill="#0d1117"/>
+    <rect x="108" y="130" width="104" height="42" rx="12" fill="none" stroke="#0088ff" stroke-width="2"/>
+
+    <!-- Left eye -->
+    <ellipse cx="140" cy="151" rx="17" ry="14" fill="#0044bb"/>
+    <ellipse cx="140" cy="151" rx="11" ry="9" fill="#0088ff"/>
+    <ellipse cx="140" cy="151" rx="5" ry="5" fill="#001133"/>
+    <ellipse cx="137" cy="148" rx="3" ry="2" fill="#66ccff" opacity="0.9"/>
+
+    <!-- Right eye -->
+    <ellipse cx="180" cy="151" rx="17" ry="14" fill="#0044bb"/>
+    <ellipse cx="180" cy="151" rx="11" ry="9" fill="#0088ff"/>
+    <ellipse cx="180" cy="151" rx="5" ry="5" fill="#001133"/>
+    <ellipse cx="177" cy="148" rx="3" ry="2" fill="#66ccff" opacity="0.9"/>
+
+    <!-- Mouth grill -->
+    <rect x="128" y="196" width="64" height="16" rx="6" fill="#0d1117"/>
+    <line x1="138" y1="200" x2="138" y2="208" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+    <line x1="148" y1="200" x2="148" y2="208" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+    <line x1="158" y1="200" x2="158" y2="208" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+    <line x1="168" y1="200" x2="168" y2="208" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+    <line x1="178" y1="200" x2="178" y2="208" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+    <line x1="188" y1="200" x2="188" y2="208" stroke="#00ff88" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- BR text badge -->
+  <circle cx="210" cy="46" r="28" fill="#00aa55"/>
+  <text x="210" y="53" font-family="monospace" font-size="18" font-weight="bold" fill="white" text-anchor="middle">BR</text>
+</svg>
